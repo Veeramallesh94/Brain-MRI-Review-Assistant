@@ -9,7 +9,7 @@ from services.summary_llm import summarize
 
 ROOT = Path(__file__).resolve().parent.parent
 app = FastAPI(title="Brain MRI Review Assistant")
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173"], allow_methods=["*"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 _net = None
 
 @app.post("/analyze")
